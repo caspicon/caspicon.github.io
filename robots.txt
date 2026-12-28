@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://caspicon.github.io/sitemap.xml

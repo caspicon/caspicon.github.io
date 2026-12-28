@@ -90,3 +90,6 @@ footer{background:var(--goy);color:#fff;padding:0 var(--x) 44px}footer>div{max-w
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 .free{margin-top:18px!important;font-weight:600;max-width:24em}.pw{max-width:1240px;margin:26px auto 0!important;text-align:center;font-size:14px}.pw a{display:inline-block;padding:12px 4px;font-weight:600}
 form .b1,.n form .b1{background:var(--goy);color:#fff;min-height:60px}.n form .b1:hover{background:var(--fir)}form .b1:disabled{opacity:.6;cursor:wait}
+
+h1 .kw{display:block;margin-top:.9em;font-size:clamp(17px,1.5vw,22px);line-height:1.35;font-weight:600;letter-spacing:0}
+.soc{display:flex;gap:20px}.soc a{color:inherit;padding:10px 0}
