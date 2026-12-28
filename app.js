@@ -122,7 +122,7 @@ form.addEventListener('submit', async (ev) => {
   } catch (e) {
     const t = `Salam. Adım ${d.Ad}, telefon ${d.Telefon}. Sahə: ${d['Sahə']}. ${d.Mesaj}`;
     btn.disabled = false; btn.textContent = 'Yenidən göndərin';
-    st.innerHTML = 'Müraciət göndərilmədi, yazdıqlarınız itməyib. <a target="_blank" rel="noopener">WhatsApp ilə göndərin</a> və ya <a>e-poçtla yazın</a>.';
+    st.innerHTML = (e.name === 'TimeoutError' ? 'Cavab gecikir, müraciətiniz bizə çatmış ola bilər. Əmin olmaq üçün ' : 'Müraciət göndərilmədi, yazdıqlarınız itməyib. ') + '<a target="_blank" rel="noopener">WhatsApp ilə göndərin</a> və ya <a>e-poçtla yazın</a>.';
     const a = st.querySelectorAll('a'); a[0].href = 'https://wa.me/994993138801?text=' + encodeURIComponent(t); a[1].href = 'mailto:caspiconbusiness@gmail.com?subject=' + encodeURIComponent('Saytdan müraciət') + '&body=' + encodeURIComponent(t);
   }
 });
