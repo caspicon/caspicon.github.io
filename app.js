@@ -116,7 +116,7 @@ form.addEventListener('submit', async (ev) => {
   const btn = $('send'), st = $('st'), d = Object.fromEntries(new FormData(form)); if (!d.email) delete d.email;
   btn.disabled = true; btn.textContent = 'Göndərilir…'; st.textContent = '';
   try {
-    const r = await fetch('https://formsubmit.co/ajax/caspiconbusiness@gmail.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) }), j = await r.json();
+    const r = await fetch('https://formsubmit.co/ajax/caspiconbusiness@gmail.com', { signal: AbortSignal.timeout(20000), method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) }), j = await r.json();
     if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || r.status);
     form.innerHTML = '<div id="done" tabindex="-1" style="display:grid;gap:16px"><h2 style="color:#0B3A5B">Müraciətiniz çatdı.</h2><p>Yazdığınız nömrə ilə sizinlə əlaqə saxlayacağıq. Təcilidirsə, zəng edin: <a href="tel:+994993138801">+994 99 313 88 01</a></p></div>'; $('done').focus();
   } catch (e) {
